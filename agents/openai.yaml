@@ -1,0 +1,1 @@
+interface: { display_name: "Web Batch Download", short_description: "Download and organize paginated web files", default_prompt: "Use $web-batch-download to download the user-authorized files from this paginated website, keep a resumable manifest, and organize the files by the requested naming and folder rules. Stop for any CAPTCHA, human verification, or rate limit." }
