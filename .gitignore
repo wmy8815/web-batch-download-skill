@@ -1,0 +1,15 @@
+# Local task state and downloaded material must stay outside the public repository.
+manifest.csv
+manifest.jsonl
+downloads/
+*.crdownload
+*.part
+
+# Local machine and credential artifacts.
+.DS_Store
+.env
+.env.*
+!.env.example
+cookies*
+*credentials*
+*browser-profile*
